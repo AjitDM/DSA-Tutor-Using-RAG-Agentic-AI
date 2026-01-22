@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-openai
+faiss-cpu
+sentence-transformers
+pdf2image
+pytesseract
+pillow
+tavily-python
+pdfplumber
+python-dotenv
