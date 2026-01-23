@@ -9,3 +9,6 @@ pillow
 tavily-python
 pdfplumber
 python-dotenv
+torch
+transformers
+streamlit
